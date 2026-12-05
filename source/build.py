@@ -3,32 +3,37 @@ from html import escape
 from pathlib import Path
 
 from content import CASE, DOMAIN, EMAIL, INDEXED, MAPS, PAGES, SERVICES
+from home_gallery import gallery as home_gallery
 from layout import (button_quote, contact_band, faq, gallery, image, link, occasion_cards,
-                    picture, shell, strip, url)
+                    picture, shell, url)
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def home():
-    return f'''<section class="hero"><div class="wrap hero-grid"><div class="hero-copy">
-    <p class="kicker">Biscuiterie artisanale à Calais</p>
-    <h1>Des sablés<br><em>à votre image.</em></h1>
-    <p class="lead">Un prénom, une date, un logo… Anne-Sophie prépare vos biscuits à la main et les personnalise pour un mariage, une fête de famille ou un cadeau d’entreprise.</p>
-    <div class="actions">{button_quote()}{link("biscuits","Découvrir les sablés","text-link")}</div></div>
-    {picture("hero","Sablés gravés · Formes et messages",True)}</div></section>
-    {strip()}
-    <section class="wrap occasions-section" id="produits"><div class="section-head"><div><p class="kicker">Les occasions</p>
-    <h2>Un biscuit pour <em>chaque occasion.</em></h2></div></div>{occasion_cards()}</section>
-    <section class="story" id="apropos"><div class="wrap story-grid">
-    <div class="portrait">{image("portrait",sizes="(max-width: 760px) 75vw, 410px")}</div>
-    <div><p class="kicker">L’atelier de Calais</p><h2>Les mains<br><em>d’Anne-Sophie.</em></h2>
-    <p>À Calais, Anne-Sophie Dubois a fait de son goût pour la pâtisserie et le dessin son métier. Elle prépare chaque sablé au beurre, puis y inscrit le détail qui le rend personnel.</p>
-    {link("atelier","Rencontrer la créatrice","text-link")}</div></div></section>
-    <section class="wrap practical"><div id="personnalisation"><p class="kicker">Sur mesure</p><h2>Que peut-on graver sur un sablé ?</h2>
-    <p>Un mot, une date, un dessin ou un logo. La taille du biscuit et le niveau de détail se choisissent ensemble.</p>{link("biscuits","Explorer les possibilités","text-link")}</div>
-    <div id="temoignages"><p class="kicker">Avis clients</p><h2>Leurs moments gourmands</h2>
-    <p>Retrouvez les avis publiés sur la fiche Google de La Délicieuserie.</p><a class="text-link" href="{MAPS}">Consulter les avis sur Google</a></div></section>
-    {contact_band()}'''
+    return f'''<section class="biscuit-cover" aria-labelledby="home-title">
+    <div class="cover-copy"><div>
+    <p class="home-eyebrow">Biscuiterie artisanale · Calais</p>
+    <h1 id="home-title">Des mots<br><em>à croquer<span>.</span></em></h1>
+    <p class="cover-intro">Un prénom, une date, un dessin… Dans son atelier de Calais, Anne-Sophie façonne à la main des sablés au beurre à votre image.</p>
+    <div class="actions">{button_quote()}<a class="text-link" href="#produits">Voir les collections</a></div>
+    </div></div>{home_gallery()}</section>
+    <div class="service-ribbon"><div class="wrap"><span>Fait main à Calais</span><i aria-hidden="true">✦</i><span>Retrait à l’atelier</span><i aria-hidden="true">✦</i><span>Envoi en France</span></div></div>
+    <section class="wrap home-collections" id="produits"><header class="collection-heading">
+    <div><p class="home-eyebrow">Les collections</p><h2>Quelle <em>occasion ?</em></h2></div>
+    {link("biscuits","Tous les sablés","text-link")}</header>{occasion_cards()}</section>
+    <section class="makers-note" id="apropos"><div class="wrap maker-layout">
+    <div class="maker-photos">{image("atelier",sizes="(max-width: 760px) 90vw, 43vw")}
+    <div class="maker-portrait">{image("portrait",sizes="145px")}</div></div>
+    <div class="maker-copy"><p class="home-eyebrow">L’atelier de Calais</p><h2>Du dessin<br><em>au sablé.</em></h2>
+    <p>Pour Anne-Sophie Dubois, tout commence par un dessin. Dans son atelier, elle prépare la pâte au beurre et y imprime les lettres, les fleurs ou les alliances qui racontent votre histoire.</p>
+    {link("atelier","Rencontrer Anne-Sophie","text-link")}</div></div></section>
+    <section class="wrap home-notes"><div id="personnalisation"><p class="home-eyebrow">La personnalisation</p><h2>Que peut-on graver ?</h2>
+    <p>Un mot tendre, une date, un logo… Anne-Sophie vous aide à choisir une forme et un motif qui resteront lisibles sur le biscuit.</p>{link("biscuits","Explorer les possibilités","text-link")}</div>
+    <div id="temoignages"><p class="home-eyebrow">Les avis clients</p><h2>Les mots des gourmands</h2>
+    <p>Retrouvez les témoignages des clients sur la fiche Google de la biscuiterie.</p><a class="text-link" href="{MAPS}">Lire les avis sur Google</a></div></section>
+    <section class="home-invitation" id="contact"><div class="wrap"><h2>Imaginons <em>vos sablés.</em></h2>
+    <p>Une idée, une date, un nombre d’invités ? Écrivez à Anne-Sophie pour recevoir votre devis gratuit.</p>{button_quote()}</div></section>'''
 
 
 def service(key):

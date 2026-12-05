@@ -88,6 +88,7 @@ def shell(key, body):
     path, _, title, desc = PAGES[key]
     tags = f'<meta name="robots" content="noindex,follow">' if key in NOINDEX else ""
     canonical = "" if key == "error" else f'<link rel="canonical" href="{DOMAIN}{path}">'
+    home_assets = '<link rel="stylesheet" href="/home.css"><script defer src="/home-gallery.js"></script>' if key == "home" else ""
     return f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -112,7 +113,7 @@ def shell(key, body):
 <script>document.documentElement.classList.add("js");</script>
 <script data-cmp-ab="1" src="https://cdn.consentmanager.net/delivery/autoblocking/ddde3729e2a51.js" data-cmp-host="a.delivery.consentmanager.net" data-cmp-cdn="cdn.consentmanager.net" data-cmp-codesrc="16"></script>
 <link rel="stylesheet" href="/styles.css">
-<script defer src="/script.js"></script>
+{home_assets}<script defer src="/script.js"></script>
 <script defer src="/consent.js"></script>
 <script type="application/ld+json">
 {structured(key)}

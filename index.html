@@ -22,7 +22,7 @@
 <script>document.documentElement.classList.add("js");</script>
 <script data-cmp-ab="1" src="https://cdn.consentmanager.net/delivery/autoblocking/ddde3729e2a51.js" data-cmp-host="a.delivery.consentmanager.net" data-cmp-cdn="cdn.consentmanager.net" data-cmp-codesrc="16"></script>
 <link rel="stylesheet" href="/styles.css">
-<script defer src="/script.js"></script>
+<link rel="stylesheet" href="/home.css"><script defer src="/home-gallery.js"></script><script defer src="/script.js"></script>
 <script defer src="/consent.js"></script>
 <script type="application/ld+json">
 {
@@ -89,34 +89,36 @@
 </div></header>
 <main id="main" tabindex="-1">
 
-<section class="hero"><div class="wrap hero-grid"><div class="hero-copy">
-    <p class="kicker">Biscuiterie artisanale à Calais</p>
-    <h1>Des sablés<br><em>à votre image.</em></h1>
-    <p class="lead">Un prénom, une date, un logo… Anne-Sophie prépare vos biscuits à la main et les personnalise pour un mariage, une fête de famille ou un cadeau d’entreprise.</p>
-    <div class="actions"><a class="button" href="/devis/">Demander un devis</a><a class="text-link" href="/biscuits-personnalises/">Découvrir les sablés</a></div></div>
-    <figure class="cover-art home-art">
-    <div class="picture-frame"><img src="/assets/media/hero-800.webp" srcset="/assets/media/hero-480.webp 480w, /assets/media/hero-800.webp 800w, /assets/media/hero-1184.webp 1184w" sizes="(max-width: 760px) 94vw, (max-width: 1280px) 49vw, 620px" width="1184" height="864" alt="Assortiment de sablés gravés de messages et de motifs sur une planche en bois" fetchpriority="high" loading="eager"></div>
-    <figcaption>Sablés gravés · Formes et messages</figcaption></figure></div></section>
-    <div class="atelier-strip"><div class="wrap"><span>Fabrication à la main</span><i aria-hidden="true">✦</i>
-    <span>Retrait à Calais</span><i aria-hidden="true">✦</i><span>Envoi en France</span></div></div>
-    <section class="wrap occasions-section" id="produits"><div class="section-head"><div><p class="kicker">Les occasions</p>
-    <h2>Un biscuit pour <em>chaque occasion.</em></h2></div></div><div class="occasions"><article class="occasion-card"><a href="/biscuits-mariage/" class="card-link">
+<section class="biscuit-cover" aria-labelledby="home-title">
+    <div class="cover-copy"><div>
+    <p class="home-eyebrow">Biscuiterie artisanale · Calais</p>
+    <h1 id="home-title">Des mots<br><em>à croquer<span>.</span></em></h1>
+    <p class="cover-intro">Un prénom, une date, un dessin… Dans son atelier de Calais, Anne-Sophie façonne à la main des sablés au beurre à votre image.</p>
+    <div class="actions"><a class="button" href="/devis/">Demander un devis</a><a class="text-link" href="#produits">Voir les collections</a></div>
+    </div></div><div class="biscuit-gallery">
+    <div class="biscuit-slides" aria-live="polite" aria-atomic="true"><div class="biscuit-slide" id="photo-hero"><img src="/assets/media/hero-800.webp" srcset="/assets/media/hero-480.webp 480w, /assets/media/hero-800.webp 800w, /assets/media/hero-1184.webp 1184w" sizes="(max-width: 760px) 100vw, (max-width: 1440px) 53vw, 760px" width="1184" height="864" alt="Assortiment de sablés gravés de messages et de motifs sur une planche en bois" fetchpriority="high" loading="eager"></div><div class="biscuit-slide" id="photo-part3" hidden><img src="/assets/media/part3-800.webp" srcset="/assets/media/part3-480.webp 480w, /assets/media/part3-800.webp 800w, /assets/media/part3-1184.webp 1184w" sizes="(max-width: 760px) 100vw, (max-width: 1440px) 53vw, 760px" width="1184" height="864" alt="Sablé aux bords cannelés orné de deux alliances, de prénoms et d’une date" loading="lazy" decoding="async"></div><div class="biscuit-slide" id="photo-part1" hidden><img src="/assets/media/part1-800.webp" srcset="/assets/media/part1-480.webp 480w, /assets/media/part1-800.webp 800w, /assets/media/part1-1024.webp 1024w" sizes="(max-width: 760px) 100vw, (max-width: 1440px) 53vw, 760px" width="1024" height="1024" alt="Sablé d’anniversaire gravé d’un cygne et de l’inscription « 10 ans »" loading="lazy" decoding="async"></div></div>
+    <div class="biscuit-choices" role="group" aria-label="Choisir la photographie de sablés" hidden>
+      <button type="button" aria-controls="photo-hero" aria-pressed="true">Assortiment</button><button type="button" aria-controls="photo-part3" aria-pressed="false">Mariage</button><button type="button" aria-controls="photo-part1" aria-pressed="false">Famille</button>
+    </div></div></section>
+    <div class="service-ribbon"><div class="wrap"><span>Fait main à Calais</span><i aria-hidden="true">✦</i><span>Retrait à l’atelier</span><i aria-hidden="true">✦</i><span>Envoi en France</span></div></div>
+    <section class="wrap home-collections" id="produits"><header class="collection-heading">
+    <div><p class="home-eyebrow">Les collections</p><h2>Quelle <em>occasion ?</em></h2></div>
+    <a class="text-link" href="/biscuits-personnalises/">Tous les sablés</a></header><div class="occasions"><article class="occasion-card"><a href="/biscuits-mariage/" class="card-link">
         <div class="card-photo"><img src="/assets/media/part3-800.webp" srcset="/assets/media/part3-480.webp 480w, /assets/media/part3-800.webp 800w, /assets/media/part3-1184.webp 1184w" sizes="(max-width: 720px) 90vw, 32vw" width="1184" height="864" alt="Sablé aux bords cannelés orné de deux alliances, de prénoms et d’une date" loading="lazy" decoding="async"></div><h3>Mariages</h3></a><p>Prénoms, alliances et cadeaux d’invités.</p></article><article class="occasion-card"><a href="/biscuits-entreprise/" class="card-link">
         <div class="card-photo"><img src="/assets/media/pros2-800.webp" srcset="/assets/media/pros2-480.webp 480w, /assets/media/pros2-800.webp 800w, /assets/media/pros2-1088.webp 1088w" sizes="(max-width: 720px) 90vw, 32vw" width="1088" height="960" alt="Sablé rond gravé du mot « Merci » au milieu de biscuits à motifs" loading="lazy" decoding="async"></div><h3>Entreprises</h3></a><p>Logos, séminaires et cadeaux clients.</p></article><article class="occasion-card"><a href="/biscuits-fetes-de-famille/" class="card-link">
         <div class="card-photo"><img src="/assets/media/part1-800.webp" srcset="/assets/media/part1-480.webp 480w, /assets/media/part1-800.webp 800w, /assets/media/part1-1024.webp 1024w" sizes="(max-width: 720px) 90vw, 32vw" width="1024" height="1024" alt="Sablé d’anniversaire gravé d’un cygne et de l’inscription « 10 ans »" loading="lazy" decoding="async"></div><h3>Fêtes de famille</h3></a><p>Anniversaires, baptêmes et naissances.</p></article></div></section>
-    <section class="story" id="apropos"><div class="wrap story-grid">
-    <div class="portrait"><img src="/assets/media/portrait-800.webp" srcset="/assets/media/portrait-480.webp 480w, /assets/media/portrait-800.webp 800w" sizes="(max-width: 760px) 75vw, 410px" width="800" height="800" alt="Anne-Sophie Dubois, créatrice de La Délicieuserie, en tenue de travail" loading="lazy" decoding="async"></div>
-    <div><p class="kicker">L’atelier de Calais</p><h2>Les mains<br><em>d’Anne-Sophie.</em></h2>
-    <p>À Calais, Anne-Sophie Dubois a fait de son goût pour la pâtisserie et le dessin son métier. Elle prépare chaque sablé au beurre, puis y inscrit le détail qui le rend personnel.</p>
-    <a class="text-link" href="/biscuiterie-calais/">Rencontrer la créatrice</a></div></div></section>
-    <section class="wrap practical"><div id="personnalisation"><p class="kicker">Sur mesure</p><h2>Que peut-on graver sur un sablé ?</h2>
-    <p>Un mot, une date, un dessin ou un logo. La taille du biscuit et le niveau de détail se choisissent ensemble.</p><a class="text-link" href="/biscuits-personnalises/">Explorer les possibilités</a></div>
-    <div id="temoignages"><p class="kicker">Avis clients</p><h2>Leurs moments gourmands</h2>
-    <p>Retrouvez les avis publiés sur la fiche Google de La Délicieuserie.</p><a class="text-link" href="https://www.google.com/maps?cid=7066990526774449785">Consulter les avis sur Google</a></div></section>
-    <section class="contact-band" id="contact"><div class="wrap band-inner"><div>
-    <p class="kicker">Un projet de biscuits</p><h2>Parlons de votre <em>occasion.</em></h2>
-    <p>Une idée, une date, une quantité approximative : Anne-Sophie vous répond avec un devis gratuit.</p></div>
-    <a class="button" href="/devis/">Demander un devis</a></div></section>
+    <section class="makers-note" id="apropos"><div class="wrap maker-layout">
+    <div class="maker-photos"><img src="/assets/media/atelier-800.webp" srcset="/assets/media/atelier-480.webp 480w, /assets/media/atelier-800.webp 800w, /assets/media/atelier-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 43vw" width="1280" height="1167" alt="Four, plaques de biscuits et robot pâtissier sous l’emblème de la biscuiterie" loading="lazy" decoding="async">
+    <div class="maker-portrait"><img src="/assets/media/portrait-800.webp" srcset="/assets/media/portrait-480.webp 480w, /assets/media/portrait-800.webp 800w" sizes="145px" width="800" height="800" alt="Anne-Sophie Dubois, créatrice de La Délicieuserie, en tenue de travail" loading="lazy" decoding="async"></div></div>
+    <div class="maker-copy"><p class="home-eyebrow">L’atelier de Calais</p><h2>Du dessin<br><em>au sablé.</em></h2>
+    <p>Pour Anne-Sophie Dubois, tout commence par un dessin. Dans son atelier, elle prépare la pâte au beurre et y imprime les lettres, les fleurs ou les alliances qui racontent votre histoire.</p>
+    <a class="text-link" href="/biscuiterie-calais/">Rencontrer Anne-Sophie</a></div></div></section>
+    <section class="wrap home-notes"><div id="personnalisation"><p class="home-eyebrow">La personnalisation</p><h2>Que peut-on graver ?</h2>
+    <p>Un mot tendre, une date, un logo… Anne-Sophie vous aide à choisir une forme et un motif qui resteront lisibles sur le biscuit.</p><a class="text-link" href="/biscuits-personnalises/">Explorer les possibilités</a></div>
+    <div id="temoignages"><p class="home-eyebrow">Les avis clients</p><h2>Les mots des gourmands</h2>
+    <p>Retrouvez les témoignages des clients sur la fiche Google de la biscuiterie.</p><a class="text-link" href="https://www.google.com/maps?cid=7066990526774449785">Lire les avis sur Google</a></div></section>
+    <section class="home-invitation" id="contact"><div class="wrap"><h2>Imaginons <em>vos sablés.</em></h2>
+    <p>Une idée, une date, un nombre d’invités ? Écrivez à Anne-Sophie pour recevoir votre devis gratuit.</p><a class="button" href="/devis/">Demander un devis</a></div></section>
 </main>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid"><div><a class="brand" href="/" aria-label="La Délicieuserie, accueil">
